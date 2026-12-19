@@ -1,0 +1,32 @@
+openapi: 3.0.3
+info: {title: Interval width, version: "1"}
+paths:
+  /ranges:
+    post:
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Interval'
+      responses:
+        "200":
+          description: Interval width
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [width]
+                properties:
+                  width: {type: integer, minimum: 1, maximum: 10, example: 4}
+        "422": {description: Invalid interval}
+components:
+  schemas:
+    Interval:
+      type: object
+      additionalProperties: false
+      required: [start, end]
+      x-less-than: [start, end]
+      properties:
+        start: {type: integer, minimum: 0, maximum: 10, example: 2}
+        end: {type: integer, minimum: 0, maximum: 10, example: 6}

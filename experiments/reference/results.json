@@ -1,0 +1,1138 @@
+{
+  "budget": 12,
+  "seeds": [
+    11,
+    23,
+    37,
+    41,
+    53,
+    71,
+    89
+  ],
+  "summary": [
+    {
+      "control_ms": {
+        "mean": 75.19068371428571,
+        "n": 7,
+        "sd": 1.7898217758982664
+      },
+      "detection_rate": {
+        "mean": 0.3333333333333333,
+        "n": 7,
+        "sd": 0.1781741612749496
+      },
+      "elapsed_ms": {
+        "mean": 74.60610857142856,
+        "n": 7,
+        "sd": 1.5315110980839315
+      },
+      "false_negatives": {
+        "mean": 2.0,
+        "n": 7,
+        "sd": 0.5345224838248488
+      },
+      "false_positives": {
+        "mean": 0.0,
+        "n": 7,
+        "sd": 0.0
+      },
+      "field_coverage": {
+        "mean": 1.0,
+        "n": 7,
+        "sd": 0.0
+      },
+      "first": {
+        "mean": 5.333333333333333,
+        "n": 6,
+        "sd": 2.2110831935702664
+      },
+      "mutation_coverage": {
+        "mean": 1.0,
+        "n": 7,
+        "sd": 0.0
+      },
+      "observations": {
+        "mean": 2.142857142857143,
+        "n": 7,
+        "sd": 0.989743318610787
+      },
+      "path": "/tickets",
+      "strategy": "random",
+      "unique": {
+        "mean": 1.0,
+        "n": 7,
+        "sd": 0.5345224838248488
+      }
+    },
+    {
+      "control_ms": {
+        "mean": 73.69003328571429,
+        "n": 7,
+        "sd": 1.854485840555712
+      },
+      "detection_rate": {
+        "mean": 1.0,
+        "n": 7,
+        "sd": 0.0
+      },
+      "elapsed_ms": {
+        "mean": 75.60347057142857,
+        "n": 7,
+        "sd": 1.4844718424800931
+      },
+      "false_negatives": {
+        "mean": 0.0,
+        "n": 7,
+        "sd": 0.0
+      },
+      "false_positives": {
+        "mean": 0.0,
+        "n": 7,
+        "sd": 0.0
+      },
+      "field_coverage": {
+        "mean": 1.0,
+        "n": 7,
+        "sd": 0.0
+      },
+      "first": {
+        "mean": 2.0,
+        "n": 7,
+        "sd": 1.6903085094570331
+      },
+      "mutation_coverage": {
+        "mean": 1.0,
+        "n": 7,
+        "sd": 0.0
+      },
+      "observations": {
+        "mean": 4.0,
+        "n": 7,
+        "sd": 0.7559289460184544
+      },
+      "path": "/tickets",
+      "strategy": "boundary",
+      "unique": {
+        "mean": 3.0,
+        "n": 7,
+        "sd": 0.0
+      }
+    },
+    {
+      "control_ms": {
+        "mean": 74.1267627142857,
+        "n": 7,
+        "sd": 1.593180706927112
+      },
+      "detection_rate": {
+        "mean": 0.8571428571428571,
+        "n": 7,
+        "sd": 0.16495721976846453
+      },
+      "elapsed_ms": {
+        "mean": 74.28795642857143,
+        "n": 7,
+        "sd": 2.3158976072375324
+      },
+      "false_negatives": {
+        "mean": 0.42857142857142855,
+        "n": 7,
+        "sd": 0.49487165930539345
+      },
+      "false_positives": {
+        "mean": 0.0,
+        "n": 7,
+        "sd": 0.0
+      },
+      "field_coverage": {
+        "mean": 1.0,
+        "n": 7,
+        "sd": 0.0
+      },
+      "first": {
+        "mean": 3.5714285714285716,
+        "n": 7,
+        "sd": 2.4411439272335804
+      },
+      "mutation_coverage": {
+        "mean": 0.7523809523809524,
+        "n": 7,
+        "sd": 0.03011693009684175
+      },
+      "observations": {
+        "mean": 2.5714285714285716,
+        "n": 7,
+        "sd": 0.49487165930539345
+      },
+      "path": "/tickets",
+      "strategy": "ontology",
+      "unique": {
+        "mean": 2.5714285714285716,
+        "n": 7,
+        "sd": 0.49487165930539345
+      }
+    },
+    {
+      "control_ms": {
+        "mean": 73.507306,
+        "n": 7,
+        "sd": 1.2471133866972277
+      },
+      "detection_rate": {
+        "mean": 0.21428571428571427,
+        "n": 7,
+        "sd": 0.24743582965269673
+      },
+      "elapsed_ms": {
+        "mean": 75.33284128571428,
+        "n": 7,
+        "sd": 1.4822191561403302
+      },
+      "false_negatives": {
+        "mean": 1.5714285714285714,
+        "n": 7,
+        "sd": 0.4948716593053935
+      },
+      "false_positives": {
+        "mean": 0.0,
+        "n": 7,
+        "sd": 0.0
+      },
+      "field_coverage": {
+        "mean": 1.0,
+        "n": 7,
+        "sd": 0.0
+      },
+      "first": {
+        "mean": 4.666666666666667,
+        "n": 3,
+        "sd": 5.185449728701348
+      },
+      "mutation_coverage": {
+        "mean": 1.0,
+        "n": 7,
+        "sd": 0.0
+      },
+      "observations": {
+        "mean": 0.5714285714285714,
+        "n": 7,
+        "sd": 0.7284313590846836
+      },
+      "path": "/ranges",
+      "strategy": "random",
+      "unique": {
+        "mean": 0.42857142857142855,
+        "n": 7,
+        "sd": 0.49487165930539345
+      }
+    },
+    {
+      "control_ms": {
+        "mean": 73.412808,
+        "n": 7,
+        "sd": 1.5085146502196864
+      },
+      "detection_rate": {
+        "mean": 0.0,
+        "n": 7,
+        "sd": 0.0
+      },
+      "elapsed_ms": {
+        "mean": 73.25955957142857,
+        "n": 7,
+        "sd": 1.1598621705427934
+      },
+      "false_negatives": {
+        "mean": 2.0,
+        "n": 7,
+        "sd": 0.0
+      },
+      "false_positives": {
+        "mean": 0.0,
+        "n": 7,
+        "sd": 0.0
+      },
+      "field_coverage": {
+        "mean": 1.0,
+        "n": 7,
+        "sd": 0.0
+      },
+      "first": null,
+      "mutation_coverage": {
+        "mean": 1.0,
+        "n": 7,
+        "sd": 0.0
+      },
+      "observations": {
+        "mean": 0.0,
+        "n": 7,
+        "sd": 0.0
+      },
+      "path": "/ranges",
+      "strategy": "boundary",
+      "unique": {
+        "mean": 0.0,
+        "n": 7,
+        "sd": 0.0
+      }
+    },
+    {
+      "control_ms": {
+        "mean": 75.960824,
+        "n": 7,
+        "sd": 1.6466595343798296
+      },
+      "detection_rate": {
+        "mean": 0.7142857142857143,
+        "n": 7,
+        "sd": 0.36421567954234174
+      },
+      "elapsed_ms": {
+        "mean": 74.69572485714285,
+        "n": 7,
+        "sd": 1.8617498598947515
+      },
+      "false_negatives": {
+        "mean": 0.5714285714285714,
+        "n": 7,
+        "sd": 0.7284313590846835
+      },
+      "false_positives": {
+        "mean": 0.0,
+        "n": 7,
+        "sd": 0.0
+      },
+      "field_coverage": {
+        "mean": 1.0,
+        "n": 7,
+        "sd": 0.0
+      },
+      "first": {
+        "mean": 2.6666666666666665,
+        "n": 6,
+        "sd": 0.9428090415820634
+      },
+      "mutation_coverage": {
+        "mean": 0.6190476190476192,
+        "n": 7,
+        "sd": 0.019440394783993446
+      },
+      "observations": {
+        "mean": 1.4285714285714286,
+        "n": 7,
+        "sd": 0.7284313590846835
+      },
+      "path": "/ranges",
+      "strategy": "ontology",
+      "unique": {
+        "mean": 1.4285714285714286,
+        "n": 7,
+        "sd": 0.7284313590846835
+      }
+    }
+  ],
+  "trials": [
+    {
+      "budget": 12,
+      "control_ms": 73.365706,
+      "defects": 3,
+      "detected": [
+        "T-long"
+      ],
+      "detection_rate": 0.3333333333333333,
+      "elapsed_ms": 77.092134,
+      "false_negatives": 2,
+      "false_positives": 0,
+      "field_coverage": 1.0,
+      "first": 2,
+      "mutation_coverage": 1.0,
+      "observations": 2,
+      "path": "/tickets",
+      "seed": 11,
+      "strategy": "random"
+    },
+    {
+      "budget": 12,
+      "control_ms": 76.085938,
+      "defects": 3,
+      "detected": [
+        "T-empty",
+        "T-high",
+        "T-long"
+      ],
+      "detection_rate": 1.0,
+      "elapsed_ms": 76.494858,
+      "false_negatives": 0,
+      "false_positives": 0,
+      "field_coverage": 1.0,
+      "first": 2,
+      "mutation_coverage": 1.0,
+      "observations": 3,
+      "path": "/tickets",
+      "seed": 11,
+      "strategy": "boundary"
+    },
+    {
+      "budget": 12,
+      "control_ms": 71.21507700000001,
+      "defects": 3,
+      "detected": [
+        "T-empty",
+        "T-long"
+      ],
+      "detection_rate": 0.6666666666666666,
+      "elapsed_ms": 69.902607,
+      "false_negatives": 1,
+      "false_positives": 0,
+      "field_coverage": 1.0,
+      "first": 2,
+      "mutation_coverage": 0.7333333333333333,
+      "observations": 2,
+      "path": "/tickets",
+      "seed": 11,
+      "strategy": "ontology"
+    },
+    {
+      "budget": 12,
+      "control_ms": 70.33360800000001,
+      "defects": 3,
+      "detected": [
+        "T-empty",
+        "T-high",
+        "T-long"
+      ],
+      "detection_rate": 1.0,
+      "elapsed_ms": 73.294751,
+      "false_negatives": 0,
+      "false_positives": 0,
+      "field_coverage": 1.0,
+      "first": 1,
+      "mutation_coverage": 1.0,
+      "observations": 4,
+      "path": "/tickets",
+      "seed": 23,
+      "strategy": "boundary"
+    },
+    {
+      "budget": 12,
+      "control_ms": 74.666165,
+      "defects": 3,
+      "detected": [
+        "T-empty",
+        "T-high",
+        "T-long"
+      ],
+      "detection_rate": 1.0,
+      "elapsed_ms": 76.306297,
+      "false_negatives": 0,
+      "false_positives": 0,
+      "field_coverage": 1.0,
+      "first": 1,
+      "mutation_coverage": 0.7333333333333333,
+      "observations": 3,
+      "path": "/tickets",
+      "seed": 23,
+      "strategy": "ontology"
+    },
+    {
+      "budget": 12,
+      "control_ms": 75.08053100000001,
+      "defects": 3,
+      "detected": [
+        "T-high"
+      ],
+      "detection_rate": 0.3333333333333333,
+      "elapsed_ms": 76.884168,
+      "false_negatives": 2,
+      "false_positives": 0,
+      "field_coverage": 1.0,
+      "first": 5,
+      "mutation_coverage": 1.0,
+      "observations": 2,
+      "path": "/tickets",
+      "seed": 23,
+      "strategy": "random"
+    },
+    {
+      "budget": 12,
+      "control_ms": 75.962625,
+      "defects": 3,
+      "detected": [
+        "T-empty",
+        "T-high",
+        "T-long"
+      ],
+      "detection_rate": 1.0,
+      "elapsed_ms": 75.674165,
+      "false_negatives": 0,
+      "false_positives": 0,
+      "field_coverage": 1.0,
+      "first": 6,
+      "mutation_coverage": 0.7333333333333333,
+      "observations": 3,
+      "path": "/tickets",
+      "seed": 37,
+      "strategy": "ontology"
+    },
+    {
+      "budget": 12,
+      "control_ms": 78.51374999999999,
+      "defects": 3,
+      "detected": [
+        "T-high"
+      ],
+      "detection_rate": 0.3333333333333333,
+      "elapsed_ms": 74.11936700000001,
+      "false_negatives": 2,
+      "false_positives": 0,
+      "field_coverage": 1.0,
+      "first": 8,
+      "mutation_coverage": 1.0,
+      "observations": 2,
+      "path": "/tickets",
+      "seed": 37,
+      "strategy": "random"
+    },
+    {
+      "budget": 12,
+      "control_ms": 72.529854,
+      "defects": 3,
+      "detected": [
+        "T-empty",
+        "T-high",
+        "T-long"
+      ],
+      "detection_rate": 1.0,
+      "elapsed_ms": 75.772852,
+      "false_negatives": 0,
+      "false_positives": 0,
+      "field_coverage": 1.0,
+      "first": 1,
+      "mutation_coverage": 1.0,
+      "observations": 4,
+      "path": "/tickets",
+      "seed": 37,
+      "strategy": "boundary"
+    },
+    {
+      "budget": 12,
+      "control_ms": 76.756569,
+      "defects": 3,
+      "detected": [
+        "T-long"
+      ],
+      "detection_rate": 0.3333333333333333,
+      "elapsed_ms": 73.520758,
+      "false_negatives": 2,
+      "false_positives": 0,
+      "field_coverage": 1.0,
+      "first": 3,
+      "mutation_coverage": 1.0,
+      "observations": 3,
+      "path": "/tickets",
+      "seed": 41,
+      "strategy": "random"
+    },
+    {
+      "budget": 12,
+      "control_ms": 76.06218700000001,
+      "defects": 3,
+      "detected": [
+        "T-empty",
+        "T-high",
+        "T-long"
+      ],
+      "detection_rate": 1.0,
+      "elapsed_ms": 78.484847,
+      "false_negatives": 0,
+      "false_positives": 0,
+      "field_coverage": 1.0,
+      "first": 6,
+      "mutation_coverage": 1.0,
+      "observations": 4,
+      "path": "/tickets",
+      "seed": 41,
+      "strategy": "boundary"
+    },
+    {
+      "budget": 12,
+      "control_ms": 75.649025,
+      "defects": 3,
+      "detected": [
+        "T-empty",
+        "T-long"
+      ],
+      "detection_rate": 0.6666666666666666,
+      "elapsed_ms": 72.679192,
+      "false_negatives": 1,
+      "false_positives": 0,
+      "field_coverage": 1.0,
+      "first": 7,
+      "mutation_coverage": 0.7333333333333333,
+      "observations": 2,
+      "path": "/tickets",
+      "seed": 41,
+      "strategy": "ontology"
+    },
+    {
+      "budget": 12,
+      "control_ms": 73.783877,
+      "defects": 3,
+      "detected": [
+        "T-empty",
+        "T-high",
+        "T-long"
+      ],
+      "detection_rate": 1.0,
+      "elapsed_ms": 75.020174,
+      "false_negatives": 0,
+      "false_positives": 0,
+      "field_coverage": 1.0,
+      "first": 2,
+      "mutation_coverage": 1.0,
+      "observations": 5,
+      "path": "/tickets",
+      "seed": 53,
+      "strategy": "boundary"
+    },
+    {
+      "budget": 12,
+      "control_ms": 72.40869599999999,
+      "defects": 3,
+      "detected": [
+        "T-empty",
+        "T-high",
+        "T-long"
+      ],
+      "detection_rate": 1.0,
+      "elapsed_ms": 74.460923,
+      "false_negatives": 0,
+      "false_positives": 0,
+      "field_coverage": 1.0,
+      "first": 6,
+      "mutation_coverage": 0.8,
+      "observations": 3,
+      "path": "/tickets",
+      "seed": 53,
+      "strategy": "ontology"
+    },
+    {
+      "budget": 12,
+      "control_ms": 75.103066,
+      "defects": 3,
+      "detected": [
+        "T-high"
+      ],
+      "detection_rate": 0.3333333333333333,
+      "elapsed_ms": 73.192118,
+      "false_negatives": 2,
+      "false_positives": 0,
+      "field_coverage": 1.0,
+      "first": 7,
+      "mutation_coverage": 1.0,
+      "observations": 3,
+      "path": "/tickets",
+      "seed": 53,
+      "strategy": "random"
+    },
+    {
+      "budget": 12,
+      "control_ms": 74.706419,
+      "defects": 3,
+      "detected": [
+        "T-empty",
+        "T-high",
+        "T-long"
+      ],
+      "detection_rate": 1.0,
+      "elapsed_ms": 77.337328,
+      "false_negatives": 0,
+      "false_positives": 0,
+      "field_coverage": 1.0,
+      "first": 2,
+      "mutation_coverage": 0.8,
+      "observations": 3,
+      "path": "/tickets",
+      "seed": 71,
+      "strategy": "ontology"
+    },
+    {
+      "budget": 12,
+      "control_ms": 74.61535599999999,
+      "defects": 3,
+      "detected": [],
+      "detection_rate": 0.0,
+      "elapsed_ms": 73.552961,
+      "false_negatives": 3,
+      "false_positives": 0,
+      "field_coverage": 1.0,
+      "first": null,
+      "mutation_coverage": 1.0,
+      "observations": 0,
+      "path": "/tickets",
+      "seed": 71,
+      "strategy": "random"
+    },
+    {
+      "budget": 12,
+      "control_ms": 73.632108,
+      "defects": 3,
+      "detected": [
+        "T-empty",
+        "T-high",
+        "T-long"
+      ],
+      "detection_rate": 1.0,
+      "elapsed_ms": 74.88067099999999,
+      "false_negatives": 0,
+      "false_positives": 0,
+      "field_coverage": 1.0,
+      "first": 1,
+      "mutation_coverage": 1.0,
+      "observations": 5,
+      "path": "/tickets",
+      "seed": 71,
+      "strategy": "boundary"
+    },
+    {
+      "budget": 12,
+      "control_ms": 72.899808,
+      "defects": 3,
+      "detected": [
+        "T-high",
+        "T-long"
+      ],
+      "detection_rate": 0.6666666666666666,
+      "elapsed_ms": 73.881254,
+      "false_negatives": 1,
+      "false_positives": 0,
+      "field_coverage": 1.0,
+      "first": 7,
+      "mutation_coverage": 1.0,
+      "observations": 3,
+      "path": "/tickets",
+      "seed": 89,
+      "strategy": "random"
+    },
+    {
+      "budget": 12,
+      "control_ms": 73.402661,
+      "defects": 3,
+      "detected": [
+        "T-empty",
+        "T-high",
+        "T-long"
+      ],
+      "detection_rate": 1.0,
+      "elapsed_ms": 75.27614100000001,
+      "false_negatives": 0,
+      "false_positives": 0,
+      "field_coverage": 1.0,
+      "first": 1,
+      "mutation_coverage": 1.0,
+      "observations": 3,
+      "path": "/tickets",
+      "seed": 89,
+      "strategy": "boundary"
+    },
+    {
+      "budget": 12,
+      "control_ms": 74.279332,
+      "defects": 3,
+      "detected": [
+        "T-empty",
+        "T-high"
+      ],
+      "detection_rate": 0.6666666666666666,
+      "elapsed_ms": 73.655183,
+      "false_negatives": 1,
+      "false_positives": 0,
+      "field_coverage": 1.0,
+      "first": 1,
+      "mutation_coverage": 0.7333333333333333,
+      "observations": 2,
+      "path": "/tickets",
+      "seed": 89,
+      "strategy": "ontology"
+    },
+    {
+      "budget": 12,
+      "control_ms": 73.280413,
+      "defects": 2,
+      "detected": [],
+      "detection_rate": 0.0,
+      "elapsed_ms": 75.232051,
+      "false_negatives": 2,
+      "false_positives": 0,
+      "field_coverage": 1.0,
+      "first": null,
+      "mutation_coverage": 1.0,
+      "observations": 0,
+      "path": "/ranges",
+      "seed": 11,
+      "strategy": "random"
+    },
+    {
+      "budget": 12,
+      "control_ms": 72.228238,
+      "defects": 2,
+      "detected": [],
+      "detection_rate": 0.0,
+      "elapsed_ms": 73.60168,
+      "false_negatives": 2,
+      "false_positives": 0,
+      "field_coverage": 1.0,
+      "first": null,
+      "mutation_coverage": 1.0,
+      "observations": 0,
+      "path": "/ranges",
+      "seed": 11,
+      "strategy": "boundary"
+    },
+    {
+      "budget": 12,
+      "control_ms": 76.707105,
+      "defects": 2,
+      "detected": [
+        "R-extra"
+      ],
+      "detection_rate": 0.5,
+      "elapsed_ms": 76.19260899999999,
+      "false_negatives": 1,
+      "false_positives": 0,
+      "field_coverage": 1.0,
+      "first": 3,
+      "mutation_coverage": 0.6111111111111112,
+      "observations": 1,
+      "path": "/ranges",
+      "seed": 11,
+      "strategy": "ontology"
+    },
+    {
+      "budget": 12,
+      "control_ms": 75.292727,
+      "defects": 2,
+      "detected": [],
+      "detection_rate": 0.0,
+      "elapsed_ms": 72.136365,
+      "false_negatives": 2,
+      "false_positives": 0,
+      "field_coverage": 1.0,
+      "first": null,
+      "mutation_coverage": 1.0,
+      "observations": 0,
+      "path": "/ranges",
+      "seed": 23,
+      "strategy": "boundary"
+    },
+    {
+      "budget": 12,
+      "control_ms": 73.522233,
+      "defects": 2,
+      "detected": [
+        "R-equal",
+        "R-extra"
+      ],
+      "detection_rate": 1.0,
+      "elapsed_ms": 74.400685,
+      "false_negatives": 0,
+      "false_positives": 0,
+      "field_coverage": 1.0,
+      "first": 4,
+      "mutation_coverage": 0.6111111111111112,
+      "observations": 2,
+      "path": "/ranges",
+      "seed": 23,
+      "strategy": "ontology"
+    },
+    {
+      "budget": 12,
+      "control_ms": 75.132268,
+      "defects": 2,
+      "detected": [
+        "R-equal"
+      ],
+      "detection_rate": 0.5,
+      "elapsed_ms": 74.793177,
+      "false_negatives": 1,
+      "false_positives": 0,
+      "field_coverage": 1.0,
+      "first": 12,
+      "mutation_coverage": 1.0,
+      "observations": 1,
+      "path": "/ranges",
+      "seed": 23,
+      "strategy": "random"
+    },
+    {
+      "budget": 12,
+      "control_ms": 77.474498,
+      "defects": 2,
+      "detected": [
+        "R-equal"
+      ],
+      "detection_rate": 0.5,
+      "elapsed_ms": 73.256866,
+      "false_negatives": 1,
+      "false_positives": 0,
+      "field_coverage": 1.0,
+      "first": 3,
+      "mutation_coverage": 0.6111111111111112,
+      "observations": 1,
+      "path": "/ranges",
+      "seed": 37,
+      "strategy": "ontology"
+    },
+    {
+      "budget": 12,
+      "control_ms": 73.25358999999999,
+      "defects": 2,
+      "detected": [],
+      "detection_rate": 0.0,
+      "elapsed_ms": 75.586906,
+      "false_negatives": 2,
+      "false_positives": 0,
+      "field_coverage": 1.0,
+      "first": null,
+      "mutation_coverage": 1.0,
+      "observations": 0,
+      "path": "/ranges",
+      "seed": 37,
+      "strategy": "random"
+    },
+    {
+      "budget": 12,
+      "control_ms": 75.34529099999999,
+      "defects": 2,
+      "detected": [],
+      "detection_rate": 0.0,
+      "elapsed_ms": 75.54498099999999,
+      "false_negatives": 2,
+      "false_positives": 0,
+      "field_coverage": 1.0,
+      "first": null,
+      "mutation_coverage": 1.0,
+      "observations": 0,
+      "path": "/ranges",
+      "seed": 37,
+      "strategy": "boundary"
+    },
+    {
+      "budget": 12,
+      "control_ms": 74.180881,
+      "defects": 2,
+      "detected": [
+        "R-equal"
+      ],
+      "detection_rate": 0.5,
+      "elapsed_ms": 76.41000000000001,
+      "false_negatives": 1,
+      "false_positives": 0,
+      "field_coverage": 1.0,
+      "first": 1,
+      "mutation_coverage": 1.0,
+      "observations": 1,
+      "path": "/ranges",
+      "seed": 41,
+      "strategy": "random"
+    },
+    {
+      "budget": 12,
+      "control_ms": 71.319428,
+      "defects": 2,
+      "detected": [],
+      "detection_rate": 0.0,
+      "elapsed_ms": 72.358006,
+      "false_negatives": 2,
+      "false_positives": 0,
+      "field_coverage": 1.0,
+      "first": null,
+      "mutation_coverage": 1.0,
+      "observations": 0,
+      "path": "/ranges",
+      "seed": 41,
+      "strategy": "boundary"
+    },
+    {
+      "budget": 12,
+      "control_ms": 78.221479,
+      "defects": 2,
+      "detected": [
+        "R-equal",
+        "R-extra"
+      ],
+      "detection_rate": 1.0,
+      "elapsed_ms": 77.57028000000001,
+      "false_negatives": 0,
+      "false_positives": 0,
+      "field_coverage": 1.0,
+      "first": 2,
+      "mutation_coverage": 0.6111111111111112,
+      "observations": 2,
+      "path": "/ranges",
+      "seed": 41,
+      "strategy": "ontology"
+    },
+    {
+      "budget": 12,
+      "control_ms": 74.077645,
+      "defects": 2,
+      "detected": [],
+      "detection_rate": 0.0,
+      "elapsed_ms": 74.164458,
+      "false_negatives": 2,
+      "false_positives": 0,
+      "field_coverage": 1.0,
+      "first": null,
+      "mutation_coverage": 1.0,
+      "observations": 0,
+      "path": "/ranges",
+      "seed": 53,
+      "strategy": "boundary"
+    },
+    {
+      "budget": 12,
+      "control_ms": 76.266271,
+      "defects": 2,
+      "detected": [
+        "R-equal",
+        "R-extra"
+      ],
+      "detection_rate": 1.0,
+      "elapsed_ms": 71.332195,
+      "false_negatives": 0,
+      "false_positives": 0,
+      "field_coverage": 1.0,
+      "first": 3,
+      "mutation_coverage": 0.6666666666666666,
+      "observations": 2,
+      "path": "/ranges",
+      "seed": 53,
+      "strategy": "ontology"
+    },
+    {
+      "budget": 12,
+      "control_ms": 74.078812,
+      "defects": 2,
+      "detected": [
+        "R-equal"
+      ],
+      "detection_rate": 0.5,
+      "elapsed_ms": 74.11717900000001,
+      "false_negatives": 1,
+      "false_positives": 0,
+      "field_coverage": 1.0,
+      "first": 1,
+      "mutation_coverage": 1.0,
+      "observations": 2,
+      "path": "/ranges",
+      "seed": 53,
+      "strategy": "random"
+    },
+    {
+      "budget": 12,
+      "control_ms": 73.734694,
+      "defects": 2,
+      "detected": [],
+      "detection_rate": 0.0,
+      "elapsed_ms": 74.947293,
+      "false_negatives": 2,
+      "false_positives": 0,
+      "field_coverage": 1.0,
+      "first": null,
+      "mutation_coverage": 0.6111111111111112,
+      "observations": 0,
+      "path": "/ranges",
+      "seed": 71,
+      "strategy": "ontology"
+    },
+    {
+      "budget": 12,
+      "control_ms": 70.813311,
+      "defects": 2,
+      "detected": [],
+      "detection_rate": 0.0,
+      "elapsed_ms": 78.068849,
+      "false_negatives": 2,
+      "false_positives": 0,
+      "field_coverage": 1.0,
+      "first": null,
+      "mutation_coverage": 1.0,
+      "observations": 0,
+      "path": "/ranges",
+      "seed": 71,
+      "strategy": "random"
+    },
+    {
+      "budget": 12,
+      "control_ms": 71.88738599999999,
+      "defects": 2,
+      "detected": [],
+      "detection_rate": 0.0,
+      "elapsed_ms": 72.658995,
+      "false_negatives": 2,
+      "false_positives": 0,
+      "field_coverage": 1.0,
+      "first": null,
+      "mutation_coverage": 1.0,
+      "observations": 0,
+      "path": "/ranges",
+      "seed": 71,
+      "strategy": "boundary"
+    },
+    {
+      "budget": 12,
+      "control_ms": 73.811867,
+      "defects": 2,
+      "detected": [],
+      "detection_rate": 0.0,
+      "elapsed_ms": 73.12172699999999,
+      "false_negatives": 2,
+      "false_positives": 0,
+      "field_coverage": 1.0,
+      "first": null,
+      "mutation_coverage": 1.0,
+      "observations": 0,
+      "path": "/ranges",
+      "seed": 89,
+      "strategy": "random"
+    },
+    {
+      "budget": 12,
+      "control_ms": 73.738941,
+      "defects": 2,
+      "detected": [],
+      "detection_rate": 0.0,
+      "elapsed_ms": 72.352432,
+      "false_negatives": 2,
+      "false_positives": 0,
+      "field_coverage": 1.0,
+      "first": null,
+      "mutation_coverage": 1.0,
+      "observations": 0,
+      "path": "/ranges",
+      "seed": 89,
+      "strategy": "boundary"
+    },
+    {
+      "budget": 12,
+      "control_ms": 75.799488,
+      "defects": 2,
+      "detected": [
+        "R-equal",
+        "R-extra"
+      ],
+      "detection_rate": 1.0,
+      "elapsed_ms": 75.17014599999999,
+      "false_negatives": 0,
+      "false_positives": 0,
+      "field_coverage": 1.0,
+      "first": 1,
+      "mutation_coverage": 0.6111111111111112,
+      "observations": 2,
+      "path": "/ranges",
+      "seed": 89,
+      "strategy": "ontology"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+openapi: 3.0.3
+info: {title: Ticket counter, version: "1"}
+paths:
+  /tickets:
+    post:
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [name, count]
+              properties:
+                name: {type: string, minLength: 1, maxLength: 8, example: Ada}
+                count: {type: integer, minimum: 1, maximum: 5, example: 2}
+      responses:
+        "200":
+          description: Recorded
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [ok]
+                properties:
+                  ok: {type: boolean}
+        "422": {description: Invalid ticket}

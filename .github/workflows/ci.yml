@@ -1,0 +1,25 @@
+name: Conformance
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: rustup update stable && rustup default stable
+      - run: rustup component add clippy rustfmt
+      - run: cargo fmt --check
+      - run: cargo check --locked
+      - run: cargo clippy --locked --all-targets -- -D warnings
+      - run: cargo test --locked
+      - run: cargo run --locked -- --spec demo.yaml --seed 71 --cases 18 --json target/report.json
+      - run: cargo run --locked -- --spec ranges.yaml --extended --pairs --export-model target/ranges-model.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: demo-report
+          path: |
+            target/report.json
+            target/ranges-model.json
+          if-no-files-found: error

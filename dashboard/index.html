@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; connect-src 'self'; script-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Schema Tester · Conformance dashboard</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="demo.js"></script>
+<script defer src="app.js"></script>
+<script defer src="lab.js"></script>
+</head>
+<body>
+<header><div class="wrap top">
+<strong class="brand"><svg viewBox="0 0 32 34" aria-hidden="true"><path fill="#b7a5ff" d="M16 1 30 6v9q0 11-14 18Q2 26 2 15V6Z"/><path stroke="#181830" stroke-width="3" fill="none" d="m9 16 5 5 9-10"/></svg>Schema Tester</strong>
+<nav><button id="overviewTab">Overview</button><button id="modelTab">Knowledge model</button><button id="experiments">Experiments</button><button hidden id="labTab">Test lab</button></nav>
+<span class="offline">Offline</span>
+<button id="import"><svg viewBox="0 0 24 24"><path d="M12 16V3m-5 5 5-5 5 5M4 15v5h16v-5"/></svg>Import JSON</button>
+<button id="export" class="primary"><svg viewBox="0 0 24 24"><path d="M12 3v13m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>Export report</button>
+</div></header>
+<main class="wrap">
+<div class="heading"><h1 id="title"></h1><span id="badge"></span></div>
+<div id="meta"></div>
+<section id="overview">
+<div id="cards"></div>
+<div id="charts"></div>
+<article class="results">
+<div class="tools"><h2>Request results</h2>
+<select aria-label="Result category" id="category"></select>
+<select aria-label="Outcome" id="outcome"></select>
+<input type="search" placeholder="Search field, rule, status…" aria-label="Search requests" id="search">
+</div>
+<div class="scroll"><table>
+<thead><tr><th>Request</th><th>Field</th><th>Mutation</th><th>Expected</th><th>Actual</th><th>Outcome</th><th></th></tr></thead>
+<tbody id="rows"></tbody></table></div>
+<div class="tools"><span id="count"></span><button id="prev">Previous</button><button id="next">Next</button></div>
+</article>
+</section>
+<section id="knowledge" hidden></section>
+<footer>API Schema Conformance Tester · Files stay in this browser <button id="reset">Restore demo</button></footer>
+</main>
+<dialog id="files"><form method="dialog"><button>Close</button></form>
+<h2>Import JSON</h2>
+<p>Choose a CLI report, a version 1 ontology, or both. Loading a report replaces the current run and clears the previous model.</p>
+<label>Report · --json<input type="file" id="reportFile" accept=".json"></label>
+<label>Ontology · --export-model<input type="file" id="modelFile" accept=".json"></label>
+<p id="error" role="alert"></p><button id="load" class="primary">Load files</button>
+</dialog>
+<dialog id="inspector"><form method="dialog"><button>Close</button></form><div id="detail"></div></dialog>
+<dialog id="lab">
+<form method="dialog"><button>Close</button></form>
+<h2>Local test lab</h2>
+<p>Embedded toy services only · No external target</p>
+<div class="config">
+<label>OpenAPI contract<select id="preset"><option value="tickets">Tickets</option><option value="ranges">Intervals</option><option disabled value="custom">Imported file</option></select></label>
+<label>Import YAML or JSON<input id="specFile" type="file" accept=".yaml,.yml,.json"></label>
+<label>Implementation<select id="service"><option value="faulty">Seeded defects</option><option value="correct">Correct control</option></select></label>
+<label>Strategy<select id="strategy"><option value="ontology">Ontology-driven</option><option value="boundary">Boundary values</option><option value="random">Conventional random</option></select></label>
+<label>Requests<input id="budget" type="number" min="1" max="500" value="18"></label>
+<label>Seed<input id="seed" type="number" min="0" max="4294967295" value="71"></label>
+<label>Launches per second<input id="rate" type="number" min="1" max="100" value="25"></label>
+<label>Concurrency<input id="workers" type="number" min="1" max="8" value="2"></label>
+</div>
+<div class="actions"><label><input id="extended" type="checkbox" checked> Extended</label><label><input id="pairs" type="checkbox" checked> Pairs</label></div>
+<progress id="progress" value="0" max="1"></progress><p id="message" role="status">Ready</p>
+<div class="actions"><button id="run" class="primary">Run tests</button><button disabled id="stop">Stop</button></div>
+<h3>Session history · last five completed runs</h3><div id="history"></div>
+</dialog>
+<dialog id="comparison">
+<form method="dialog"><button>Close</button></form>
+<h2>Strategy comparison</h2>
+<p>Load experiment results.json or review the bundled measurements in the local app.</p>
+<input aria-label="Experiment JSON" id="trialFile" type="file" accept=".json">
+<p id="trialError" role="alert"></p>
+<div id="plots"></div>
+</dialog>
+</body></html>
