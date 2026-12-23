@@ -10,7 +10,7 @@
 [![Run locally](https://img.shields.io/badge/RUN-AXIOM_LAB-147f83?style=for-the-badge)](#run-axiom-locally)
 [![Research](https://img.shields.io/badge/READ-RESEARCH-34466a?style=for-the-badge)](#the-experiment)
 
-[![Rust](https://img.shields.io/badge/Rust-2024-292d3e?logo=rust&logoColor=white)](Cargo.toml)
+[![Rust](https://img.shields.io/badge/Rust_edition-2024-292d3e?logo=rust&logoColor=white)](Cargo.toml)
 [![OpenAPI](https://img.shields.io/badge/OpenAPI-3.0_subset-6ba539?logo=openapiinitiative&logoColor=white)](ONTOLOGY.md)
 [![Project](https://img.shields.io/badge/UFAR-Project_S3_2026--27-54418c)](#the-team)
 
@@ -20,7 +20,7 @@
 
 ---
 
-## 01 / The idea
+## The idea
 
 An API contract describes what a service promises to accept and return. But documentation alone cannot guarantee that an implementation follows those promises.
 
@@ -30,7 +30,7 @@ Instead of relying solely on handwritten examples, AXIOM builds a typed knowledg
 
 > **From a specification to a test. From a test to evidence. From evidence to an explanation.**
 
-## 02 / Explore the project
+## Explore the project
 
 | Interactive website | Local research laboratory |
 | :--- | :--- |
@@ -41,7 +41,7 @@ Instead of relying solely on handwritten examples, AXIOM builds a typed knowledg
 
 The public website is an illustrative JavaScript simulation, not a hosted Rust backend. Real HTTP measurements are produced by the local application and experiment runner.
 
-## 03 / How AXIOM thinks
+## How AXIOM thinks
 
 ```mermaid
 flowchart LR
@@ -67,7 +67,7 @@ Imagine an interval API whose contract requires `0 ≤ start < end ≤ 10`.
 
 AXIOM identifies the disagreement and associates it with the relevant constraint. It can also detect malformed success responses and unexpected server statuses.
 
-## 04 / What we built
+## What we built
 
 | Capability | Description |
 | :--- | :--- |
@@ -78,7 +78,7 @@ AXIOM identifies the disagreement and associates it with the relevant constraint
 | **Experimental framework** | Paired correct and deliberately defective implementations with JSON and CSV measurements. |
 | **Offline analysis** | Model export, report import and a standalone browser dashboard. |
 
-## 05 / The experiment
+## The experiment
 
 We investigated how three testing strategies perform under the same twelve-request budget on two small API contracts.
 
@@ -106,7 +106,7 @@ These results concern only the two controlled fixtures, five designed defects, s
 
 [Experimental protocol and full results](EXPERIMENTS.md) · [Reference data (JSON)](experiments/reference/results.json) · [Trial data (CSV)](experiments/reference/trials.csv)
 
-## 06 / Run AXIOM locally
+## Run AXIOM locally
 
 Requirements: stable Rust and Cargo, and loopback socket permission.
 
@@ -137,7 +137,7 @@ AXIOM is a bounded educational research tool, not a general-purpose API scanner.
 
 [**Complete setup and CLI usage guide →**](USAGE.md)
 
-## 07 / Project documentation
+## Project documentation
 
 | Explore | Reference |
 | :--- | :--- |
@@ -149,7 +149,7 @@ AXIOM is a bounded educational research tool, not a general-purpose API scanner.
 | Verification and acceptance | [Test results](TEST_RESULTS.md) · [Acceptance plan](FINAL_PLAN.md) |
 | Academic project and defense | [Project criteria](PROJECT.md) · [Defense](DEFENSE.md) · [Review](REVIEW.md) |
 
-## 08 / The team
+## The team
 
 **French University in Armenia (UFAR)**  
 Faculty of Computer Science and Applied Mathematics · Professional Project S3 · 2026–2027
