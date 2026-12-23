@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+<title id="title">AXIOM — Contract Intelligence</title><desc id="desc">A dark blue and violet project banner with a network of connected schema, rule and verdict nodes.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#080d19"/><stop offset="1" stop-color="#171b3d"/></linearGradient><linearGradient id="accent"><stop stop-color="#6ce5db"/><stop offset="1" stop-color="#9d85ff"/></linearGradient><radialGradient id="glow"><stop stop-color="#7359db" stop-opacity=".27"/><stop offset="1" stop-color="#7359db" stop-opacity="0"/></radialGradient><pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#95a8da" stroke-opacity=".075"/></pattern></defs>
+<rect x="1" y="1" width="1198" height="338" rx="22" fill="url(#bg)" stroke="#394362"/><rect x="2" y="2" width="1196" height="336" rx="21" fill="url(#grid)"/><ellipse cx="960" cy="160" rx="260" ry="160" fill="url(#glow)"/>
+<g font-family="ui-monospace,monospace"><text x="49" y="51" fill="#80e5d8" font-size="14" letter-spacing="3">UFAR / PROJECT S3 / 2026–27</text><text x="52" y="279" fill="#9eaec9" font-size="14" letter-spacing="1.4">RUST  ·  OPENAPI  ·  ONTOLOGY-DRIVEN TESTING</text></g>
+<g font-family="system-ui,Arial,sans-serif"><text x="43" y="153" font-weight="800" font-size="105" letter-spacing="12" fill="#f1f5ff">AXIOM</text><text x="50" y="199" fill="#c5d0ec" font-size="26" font-weight="600">Contract intelligence</text><text x="50" y="232" fill="#a8b8d4" font-size="19">A contract is a promise. Does it hold?</text></g>
+<g fill="none" stroke="url(#accent)" stroke-width="2" opacity=".75"><path d="M700 100L865 170 1025 91M865 170l160 88M700 246l165-76"/><path d="M700 100v146M1025 91v167" stroke-dasharray="5 8" opacity=".45"/></g>
+<g font-family="ui-monospace,monospace" font-size="12" text-anchor="middle">
+<g><rect x="644" y="76" width="112" height="48" rx="8" fill="#101d30" stroke="#5cbcc5"/><text x="700" y="105" fill="#b9f6ed">SCHEMA</text></g>
+<g><rect x="644" y="222" width="112" height="48" rx="8" fill="#101d30" stroke="#5cbcc5"/><text x="700" y="251" fill="#b9f6ed">REQUEST</text></g>
+<g><rect x="805" y="142" width="120" height="56" rx="10" fill="#222343" stroke="#aa93ff" stroke-width="2"/><text x="865" y="175" fill="#eee7ff" font-size="14">RULE ENGINE</text></g>
+<g><rect x="968" y="67" width="114" height="48" rx="8" fill="#101d30" stroke="#6ce5db"/><text x="1025" y="96" fill="#b9f6ed">EXPECTED</text></g>
+<g><rect x="968" y="234" width="114" height="48" rx="8" fill="#20192f" stroke="#a98cfa"/><text x="1025" y="263" fill="#e0cfff">OBSERVED</text></g></g>
+<path d="M50 307h1100" stroke="url(#accent)" stroke-width="2" opacity=".7"/>
+</svg>
