@@ -1,106 +1,173 @@
+<div align="center">
+
+<img src=".github/axiom-banner.svg" alt="AXIOM — Contract Intelligence. A contract is a promise. Does it hold?" width="100%">
+
 # API Schema Conformance Tester
 
-This Rust CLI derives bounded JSON requests from a small OpenAPI 3.0 profile. It predicts 200 or 422 from the contract and checks observed statuses and success bodies. Use synthetic data and disposable local services you have permission to test. POST and PUT can modify data.
+**An experimental platform for turning API contracts into explainable tests.**
 
-## Launch the local application
+[![Live showcase](https://img.shields.io/badge/EXPLORE-LIVE_SHOWCASE-7358d9?style=for-the-badge)](https://veraghazaryan.github.io/API-Schema-Conformance-Tester/)
+[![Run locally](https://img.shields.io/badge/RUN-AXIOM_LAB-147f83?style=for-the-badge)](#run-axiom-locally)
+[![Research](https://img.shields.io/badge/READ-RESEARCH-34466a?style=for-the-badge)](#the-experiment)
 
-```sh
+[![Rust](https://img.shields.io/badge/Rust-2024-292d3e?logo=rust&logoColor=white)](Cargo.toml)
+[![OpenAPI](https://img.shields.io/badge/OpenAPI-3.0_subset-6ba539?logo=openapiinitiative&logoColor=white)](ONTOLOGY.md)
+[![Project](https://img.shields.io/badge/UFAR-Project_S3_2026--27-54418c)](#the-team)
+
+[**Open the interactive website ↗**](https://veraghazaryan.github.io/API-Schema-Conformance-Tester/)
+
+</div>
+
+---
+
+## 01 / The idea
+
+An API contract describes what a service promises to accept and return. But documentation alone cannot guarantee that an implementation follows those promises.
+
+**AXIOM asks a simple question: what happens when we deliberately break a rule?**
+
+Instead of relying solely on handwritten examples, AXIOM builds a typed knowledge model from a supported OpenAPI contract, generates bounded requests, predicts their expected outcomes and compares those predictions with observed HTTP responses. Each result can be traced back to the constraint being tested.
+
+> **From a specification to a test. From a test to evidence. From evidence to an explanation.**
+
+## 02 / Explore the project
+
+| Interactive website | Local research laboratory |
+| :--- | :--- |
+| Explore the project without installing anything. | Execute the actual Rust testing engine. |
+| Choose contracts and strategies in a browser simulation. | Run controlled HTTP experiments against embedded fixtures. |
+| Navigate the knowledge graph and view archived research results. | Inspect faults, coverage, run history and export reports. |
+| [**Launch the showcase ↗**](https://veraghazaryan.github.io/API-Schema-Conformance-Tester/) | [**Local setup ↘**](#run-axiom-locally) |
+
+The public website is an illustrative JavaScript simulation, not a hosted Rust backend. Real HTTP measurements are produced by the local application and experiment runner.
+
+## 03 / How AXIOM thinks
+
+```mermaid
+flowchart LR
+    A["OpenAPI contract"] --> B["Typed knowledge model"]
+    B --> C["Seeded test generation"]
+    C --> D["Controlled HTTP service"]
+    B --> E["Expected outcome"]
+    D --> F["Observed outcome"]
+    E --> G["Conformance verdict"]
+    F --> G
+    G --> H["Report and rule trace"]
+```
+
+Imagine an interval API whose contract requires `0 ≤ start < end ≤ 10`.
+
+```json
+{ "start": 0, "end": 0 }
+```
+
+| Contract rule | Prediction | Defective fixture | Verdict |
+| :--- | :---: | :---: | :--- |
+| Start must be strictly less than end | HTTP 422 | HTTP 200 | Accepted invalid input |
+
+AXIOM identifies the disagreement and associates it with the relevant constraint. It can also detect malformed success responses and unexpected server statuses.
+
+## 04 / What we built
+
+| Capability | Description |
+| :--- | :--- |
+| **Contract interpretation** | Supported OpenAPI 3.0 YAML/JSON profiles, typed objects and selected validation constraints. |
+| **Three generation strategies** | Random, boundary-value and ontology-driven testing with reproducible seeds. |
+| **Explainable results** | Expected vs. observed statuses, response validation, targeted fields and rule IDs. |
+| **Interactive research lab** | Configuration, run and stop controls, ontology navigation, fault inspection and coverage charts. |
+| **Experimental framework** | Paired correct and deliberately defective implementations with JSON and CSV measurements. |
+| **Offline analysis** | Model export, report import and a standalone browser dashboard. |
+
+## 05 / The experiment
+
+We investigated how three testing strategies perform under the same twelve-request budget on two small API contracts.
+
+<div align="center">
+
+| Paired trials | HTTP requests | Strategies | Planted defects |
+| :---: | :---: | :---: | :---: |
+| **42** | **1,008** | **3** | **5** |
+
+</div>
+
+**Mean percentage of distinct planted defects detected** across seven seeds:
+
+| Strategy | Tickets | Intervals |
+| :--- | ---: | ---: |
+| Random | 33.3% | 21.4% |
+| Boundary | **100%** | 0% |
+| Ontology-driven | 85.7% | **71.4%** |
+
+Boundary testing excelled when defects were triggered by scalar limits. Ontology-driven testing performed better on the interval fixture, which included relational and closed-object constraints. No false positives were recorded in these trials.
+
+**The takeaway:** the structure of the contract matters. No strategy won universally.
+
+These results concern only the two controlled fixtures, five designed defects, seven seeds and one request budget; they are not a general production reliability benchmark.
+
+[Experimental protocol and full results](EXPERIMENTS.md) · [Reference data (JSON)](experiments/reference/results.json) · [Trial data (CSV)](experiments/reference/trials.csv)
+
+## 06 / Run AXIOM locally
+
+Requirements: stable Rust and Cargo, and loopback socket permission.
+
+```bash
+git clone https://github.com/veraghazaryan/API-Schema-Conformance-Tester.git
+cd API-Schema-Conformance-Tester
 cargo run --locked --bin app
 ```
 
-Open the printed loopback URL. Stop the server with Ctrl-C. The initial view is a labeled recording. For a live demonstration, open **Test lab**, choose **Intervals**, keep **Ontology-driven**, **Extended** and **Pairs** enabled, enter **19** requests, then select **Run tests**. Inspect the two planted faults and follow **Trace through model**. Repeat with the correct control to see all 19 pass. The last five completed browser runs are available in the lab until reload. Export a report to retain it.
+Open the local URL printed in the terminal. In **Test lab**, select **Intervals**, choose **Ontology-driven** with **Extended** and **Pairs** enabled, set the budget to **19** requests, then run the tests. Inspect the two planted defects and repeat with the correct control.
 
-Import a trusted OpenAPI file of up to 64 KiB to compare a modified POST /tickets or /ranges contract against the corresponding embedded implementation. The browser cannot choose a network destination. Use the offline model export for other paths or PUT. See the [dashboard guide](dashboard/README.md) for limits and browser verification.
+To reproduce the research comparison in a fresh output directory:
 
-## Reproduce the comparison
-
-```sh
+```bash
 cargo run --locked --bin experiment -- target/my-trials
 ```
 
-Choose a fresh directory. This evaluates three strategies against correct and defective embedded implementations using seven paired seeds. **Experiments** displays the archived measurements in the local app and can load your generated results.json. The [protocol and results](EXPERIMENTS.md) define the five defects and explain why strategy rankings change between contracts. See also the [audit and acceptance plan](FINAL_PLAN.md).
+To verify the code:
 
-## Embedded demonstration
-
-With current stable Rust and Cargo, run these commands from the project root.
-
-```sh
-cargo build --locked
-cargo run --locked -- --spec demo.yaml --seed 71 --cases 18 --json target/report.json
-cargo run --locked -- --extended --cases 15 --fail-on-fault
-```
-
-The first run exercises two nine-request rounds against the embedded ticket service. Expect six faulty observations. The extended run exercises one round and deliberately exits 1. The service simulates empty-name acceptance, a malformed success and a 500. No separate server is needed.
-
-## Independent local API
-
-Start the included stateless interval service in a separate terminal.
-
-```sh
-cargo run --locked --bin ranges
-```
-
-It prints its temporary address. In another terminal replace PORT below with the printed port. Stop the service with Ctrl-C afterward.
-
-```sh
-cargo run --locked -- --spec ranges.yaml --authorized-local 127.0.0.1:PORT --extended --pairs --cases 19 --fail-on-fault --json target/ranges.json
-```
-
-The API independently checks that 0 ≤ start < end ≤ 10 and returns the width. Expect 19 passes, including rejection of equal endpoints. For another explicitly authorized local API, supply its own [supported contract](ONTOLOGY.md) and exact address. The flag asserts permission for that run. The tester accepts only literal 127.0.0.1 and a nonzero port. It ignores server URLs, disables proxies and redirects, and never discovers services. Without the flag only the embedded /tickets operation runs.
-
-## Inspect the model offline
-
-```sh
-cargo run --locked -- --spec ranges.yaml --extended --pairs --export-model target/ranges-model.json
-```
-
-To inspect the new PUT profile with bounded arrays, enums, exclusive integer endpoints and nested properties, run the following offline command.
-
-```sh
-cargo run --locked -- --spec profile.yaml --extended --pairs --export-model target/profile-model.json
-```
-
-Choose a fresh filename. Export creates a new JSON file without starting a service or sending HTTP. It includes example bodies. Match its rule IDs to a report generated with the same contract, build and mode. Count the rules to choose a complete round budget for fixed plans. Random testing samples with replacement.
-
-| Option | Default | Meaning |
-|---|---|---|
-| --strategy | ontology | ontology, boundary or random. Extended and pair flags affect ontology only |
-| --spec | embedded demo.yaml | Trusted local YAML or JSON up to 1 MiB |
-| --authorized-local | absent | Explicit loopback address, requires --spec |
-| --extended | off | Additional type, optional and endpoint cases |
-| --pairs | off | Up to eight adjacent two-field cases per round |
-| --export-model | absent | Offline export, incompatible with --json and --authorized-local |
-| --cases | 9 | 1–10000 requests total, may stop mid-round |
-| --seed | 42 | Unsigned 64-bit generation and ordering seed |
-| --concurrency | 4 | 1–32 outstanding worker tasks |
-| --rate | 50 | 1–200 task launches per second |
-| --timeout-ms | 2000 | 1–30000 ms per HTTP request |
-| --json | absent | Replace a dedicated output file in an existing directory |
-| --fail-on-fault | off | Enable strict exit status |
-
-## Reading reports
-
-The console shows the strategy, fixture, operation, seed, round size, passes, faults, errors and attempted coverage. JSON adds ordered observations, primary outcome totals and non-pass groups. Each observation contains the targeted fields, mutation ID, expected and actual statuses, request and response violations and primary outcome. A malformed 200 takes priority over accepted invalid input. The independent accepted_invalid flag preserves both facts. The JSON report includes `passed`, `accepted_invalid_count` and `response_constraint_failures`. The last map counts failures by response field and constraint. The empty key denotes the whole object. These counts can overlap primary outcomes. For example, the 18-request demo has four invalid requests receiving 200, including two with malformed success bodies. Empty response violations can also mean no schema check took place.
-
-Coverage counts attempts including execution errors. Fields count targets, including both members of a pair. Mutation hits count distinct plan IDs and their repetitions, excluding control ID zero. Coverage describes the selected plan and cannot establish exhaustive validation.
-
-Exit 0 means execution completed, including non-strict runs with faults. Strict runs with faults exit 1. Invalid input, setup or output failures, timeouts, transport errors and the 64 KiB success-body limit exit 2 with priority over faults.
-
-## Verification
-
-```sh
+```bash
 cargo fmt --check
 cargo check
 cargo clippy --all-targets -- -D warnings
 cargo test --locked
 ```
 
-Tests require loopback socket permission. CI embeds both handlers in the toy server for HTTP tests and checks both fixtures and strict exit codes and is configured to upload the ticket report and interval model. See [architecture](ARCHITECTURE.md), [defense](DEFENSE.md), [local results](TEST_RESULTS.md), [original criteria](PROJECT.md) and [review](REVIEW.md).
+AXIOM is a bounded educational research tool, not a general-purpose API scanner. The browser lab uses controlled embedded implementations; explicitly authorized loopback services can be tested using the CLI. Use disposable services and synthetic data. POST and PUT requests may modify data.
 
-## Optional offline dashboard
+[**Complete setup and CLI usage guide →**](USAGE.md)
 
-Open [dashboard/index.html](dashboard/index.html) directly in a modern browser. Keep the dashboard directory together. No server, build step, or package installation is required. The initial demonstration uses a recorded embedded ticket run with simulated defects.
+## 07 / Project documentation
 
-Use **Import JSON** to load a report from `--json` and optionally a matching ontology from `--export-model`. Select **Inspect** to compare expected and observed statuses. **Knowledge model** shows constraints and rule selection. **Export report** downloads the complete active report, including filtered-out observations. See the [dashboard guide](dashboard/README.md) for examples, limitations and browser checks.
+| Explore | Reference |
+| :--- | :--- |
+| Installation, CLI options, reports and examples | [Usage guide](USAGE.md) |
+| System architecture and execution flow | [Architecture](ARCHITECTURE.md) |
+| Supported contracts and knowledge model | [Ontology](ONTOLOGY.md) |
+| Experimental methodology and limitations | [Experiments](EXPERIMENTS.md) |
+| Local and offline dashboard | [Dashboard guide](dashboard/README.md) |
+| Verification and acceptance | [Test results](TEST_RESULTS.md) · [Acceptance plan](FINAL_PLAN.md) |
+| Academic project and defense | [Project criteria](PROJECT.md) · [Defense](DEFENSE.md) · [Review](REVIEW.md) |
 
-Direct file mode has no test execution interface. The local application runs only the embedded fixtures. Separately authorized services remain a CLI feature.
+## 08 / The team
+
+**French University in Armenia (UFAR)**  
+Faculty of Computer Science and Applied Mathematics · Professional Project S3 · 2026–2027
+
+| Name | Role |
+| :--- | :--- |
+| [Vera Ghazaryan](https://github.com/veraghazaryan) | Project team member |
+| [Yeva Dallakyan](https://github.com/yevaoa) | Project team member |
+| Robert Tadevosyan | Project mentor |
+
+---
+
+<div align="center">
+
+**AXIOM / CONTRACT INTELLIGENCE**
+
+*Because an API should do what it promises.*
+
+[Explore the project website ↗](https://veraghazaryan.github.io/API-Schema-Conformance-Tester/)
+
+</div>
